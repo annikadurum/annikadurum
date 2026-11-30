@@ -1,5 +1,7 @@
 # Hi, I'm Annika 👋
 
+_Translating geek-speak for the layman._
+
 Senior Technical Writer and Editor with 10+ years of experience in SaaS, biotech, and engineering. I lead documentation in docs-as-code environments, including an audit and rebrand of 400+ pages and self-serve onboarding content that replaced live white-glove sessions. I document products from beta through general availability, working with engineering, product, and support to close documentation gaps. I also mentor writers, own style guides, and co-lead an employee resource group.
 
 ## What I do
