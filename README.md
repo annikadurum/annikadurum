@@ -26,6 +26,10 @@ Technical editing · Style guide development (Microsoft Manual of Style, Standar
 - [1Password SaaS Manager Administrator Dashboard](https://annikadurum.github.io/annikadurum/saas-manager-admin-dashboard.html)
 - [Illumina NextSeq 1000 and 2000 Sequencing System](docs/Nextseq-1000-2000segment.pdf)
 
+### Just for fun
+
+- [Illamana Cake Prep Reference Guide](docs/illamana-cake-prep-reference-guide-10000000114M4-00.pdf)
+
 ## Beyond docs
 
 I just love words. In addition to technical docs, I also:
